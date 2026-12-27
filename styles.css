@@ -1,2 +1,22 @@
 
 /* Your CSS Code here. */
+  .holder {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            height: 100vh;
+            gap: 10px;
+        }
+
+        .item {
+            height: 70px;
+            width: 70px;
+            padding: 20px;
+            font-weight: 900;
+            background-color: coral;
+            border: 1px solid black;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            display-basis: 200px;
+        }
